@@ -450,3 +450,8 @@ body {
   border: none;
   font-family: var(--font-mono);
 }
+
+.accordion-body a {
+  color: var(--turuncu);
+  font-weight: 700;
+}
