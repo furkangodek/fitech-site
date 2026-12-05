@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fİ-TECH | Fikir ve Teknoloji Kulübü</title>
+    <meta name="description" content="Mudanya Üniversitesi Fikir ve Teknoloji Kulübü. Fikirden teknolojiye, geleceğe iz bırak.">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#anasayfa">
+        <img src="img/logo.png" alt="Fİ-TECH logo" width="40" height="40">
+        <span class="brand-text">Fİ-TECH</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#anasayfa"><span>01</span> Ana Sayfa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hakkimizda"><span>02</span> Hakkımızda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#etkinlikler"><span>03</span> Etkinlikler</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ekip"><span>04</span> Ekip</a></li>
+          <li class="nav-item"><a class="nav-link" href="#iletisim"><span>05</span> İletişim</a></li>
+          <li class="nav-item ms-lg-3"><button id="palet-ac" class="palet-ipucu" type="button">⌘K</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="anasayfa" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <p class="mono-tag">// mudanya üniversitesi · fikir ve teknoloji kulübü</p>
+          <h1 class="hero-title">
+            Fikirden<br>
+            <span id="degisen" class="hl"></span><span class="cursor">|</span>
+          </h1>
+          <p class="hero-sub">Geleceğe iz bırak.</p>
+          <a href="#hakkimizda" class="btn btn-fitech mt-3">Bizi tanı →</a>
+        </div>
+        <div class="col-lg-5 text-center">
+          <div class="plan-frame">
+            <img src="img/logo.png" alt="Fİ-TECH" class="hero-logo">
+            <span class="plan-note">fig. 1 — kulüp amblemi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+    <!-- HAKKIMIZDA -->
+  <section id="hakkimizda" class="bolum">
+    <div class="container">
+      <p class="mono-tag">// 02 hakkımızda</p>
+      <div class="row g-5 align-items-center">
+
+        <div class="col-lg-6">
+          <h2 class="bolum-baslik">Fikirlerin teknolojiyle gerçeğe dönüştüğü yer.</h2>
+          <p class="bolum-metin">
+            Fikir ve Teknoloji Kulübü olarak öğrencilerimizin potansiyellerini ortaya çıkarmak için
+            modern bir ekosistem sunuyoruz. Teorik bilgiyi pratikle birleştiriyor, yazılımdan
+            donanıma her alanda üretmeyi hedefliyoruz.
+          </p>
+
+          <div class="row g-3 mt-2">
+            <div class="col-4">
+              <div class="stat-kutu">
+                <span class="stat-sayi" data-hedef="350">0</span><span class="stat-arti">+</span>
+                <span class="stat-etiket">aktif üye</span>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="stat-kutu">
+                <span class="stat-sayi" data-hedef="16">0</span><span class="stat-arti">+</span>
+                <span class="stat-etiket">kadro</span>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="stat-kutu">
+                <span class="stat-sayi">2024</span>
+                <span class="stat-etiket">kuruluş</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <figure class="foto-cerceve">
+            <img src="img/grup.png" alt="Kulüp ekibi" class="img-fluid">
+            <figcaption class="plan-note">fig. 2 — ekip, bir etkinlik sonrası</figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+    <!-- ETKİNLİKLER -->
+  <section id="etkinlikler" class="bolum">
+    <div class="container">
+      <p class="mono-tag">// 03 etkinlikler</p>
+      <h2 class="bolum-baslik">Git geçmişimiz.</h2>
+      <p class="bolum-metin">Her etkinlik, kulübün tarihine atılmış bir commit.</p>
+
+      <div class="git-log mt-5">
+
+        <article class="commit">
+          <span class="commit-nokta"></span>
+          <button class="commit-baslik" type="button" data-bs-toggle="collapse" data-bs-target="#c1">
+            <span class="commit-hash">a3f9c2e</span>
+            <span class="commit-mesaj">feat: örnek etkinlik 1</span>
+            <span class="commit-tarih">12 Kas 2026</span>
+          </button>
+          <div class="collapse" id="c1">
+            <div class="commit-detay">
+              Etkinliğin kısa açıklaması buraya gelecek. Nerede yapıldı, kimler katıldı, ne öğrenildi?
+            </div>
+          </div>
+        </article>
+
+        <article class="commit">
+          <span class="commit-nokta"></span>
+          <button class="commit-baslik" type="button" data-bs-toggle="collapse" data-bs-target="#c2">
+            <span class="commit-hash">7be41d0</span>
+            <span class="commit-mesaj">feat: örnek etkinlik 2</span>
+            <span class="commit-tarih">28 Eki 2026</span>
+          </button>
+          <div class="collapse" id="c2">
+            <div class="commit-detay">
+              İkinci etkinliğin açıklaması.
+            </div>
+          </div>
+        </article>
+
+        <article class="commit">
+          <span class="commit-nokta"></span>
+          <button class="commit-baslik" type="button" data-bs-toggle="collapse" data-bs-target="#c3">
+            <span class="commit-hash">0c5d8a1</span>
+            <span class="commit-mesaj">init: kulüp kuruldu</span>
+            <span class="commit-tarih">2024</span>
+          </button>
+          <div class="collapse" id="c3">
+            <div class="commit-detay">
+              Fİ-TECH'in ilk adımı. Her şey burada başladı.
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+    <!-- EKİP -->
+  <section id="ekip" class="bolum">
+    <div class="container">
+      <p class="mono-tag">// 04 ekip</p>
+      <h2 class="bolum-baslik">Topluluğun arkasındaki ekip.</h2>
+      <p class="bolum-metin">Kartın üzerine gel, arkasını çevir.</p>
+
+      <div class="row g-4 mt-4">
+
+        <!-- ÜYE KARTI (bu bloğu çoğaltacaksın) -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="kimlik">
+            <div class="kimlik-ic">
+
+              <div class="kimlik-on">
+                <div class="kimlik-ust">Fİ-TECH · ÜYE KİMLİĞİ</div>
+                <div class="kimlik-foto">A</div>
+                <h3 class="kimlik-ad">Ad Soyad</h3>
+                <p class="kimlik-rol">Kulüp Başkanı</p>
+              </div>
+
+              <div class="kimlik-arka">
+                <p class="kimlik-satir"><span>bölüm:</span> Bilgisayar Müh.</p>
+                <p class="kimlik-satir"><span>favori dil:</span> C++</p>
+                <p class="kimlik-satir"><span>motto:</span> "Önce çalışsın, sonra güzelleşsin."</p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <!-- /ÜYE KARTI -->
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="kimlik">
+            <div class="kimlik-ic">
+              <div class="kimlik-on">
+                <div class="kimlik-ust">Fİ-TECH · ÜYE KİMLİĞİ</div>
+                <div class="kimlik-foto">B</div>
+                <h3 class="kimlik-ad">Ad Soyad</h3>
+                <p class="kimlik-rol">Başkan Yardımcısı</p>
+              </div>
+              <div class="kimlik-arka">
+                <p class="kimlik-satir"><span>bölüm:</span> ...</p>
+                <p class="kimlik-satir"><span>favori dil:</span> Python</p>
+                <p class="kimlik-satir"><span>motto:</span> "..."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="kimlik">
+            <div class="kimlik-ic">
+              <div class="kimlik-on">
+                <div class="kimlik-ust">Fİ-TECH · ÜYE KİMLİĞİ</div>
+                <div class="kimlik-foto">C</div>
+                <h3 class="kimlik-ad">Ad Soyad</h3>
+                <p class="kimlik-rol">Sosyal Medya</p>
+              </div>
+              <div class="kimlik-arka">
+                <p class="kimlik-satir"><span>bölüm:</span> ...</p>
+                <p class="kimlik-satir"><span>favori dil:</span> JavaScript</p>
+                <p class="kimlik-satir"><span>motto:</span> "..."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>  
+
+    <!-- SSS -->
+  <section id="sss" class="bolum">
+    <div class="container">
+      <p class="mono-tag">// sss</p>
+      <h2 class="bolum-baslik">Merak edilenler.</h2>
+
+      <div class="accordion mt-4" id="sssListe">
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#s1">
+              Kulübe nasıl katılabilirim?
+            </button>
+          </h3>
+          <div id="s1" class="accordion-collapse collapse" data-bs-parent="#sssListe">
+            <div class="accordion-body">
+              Katılım yolunu buraya yaz (form linki, Instagram'dan mesaj, tanıtım günü vb.).
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#s2">
+              Teknik bilgi bilmem şart mı?
+            </button>
+          </h3>
+          <div id="s2" class="accordion-collapse collapse" data-bs-parent="#sssListe">
+            <div class="accordion-body">
+              Kesinlikle hayır! Fİ-TECH her seviyeden öğrenciye açıktır. Bizim için önemli olan teknik bilgin değil, öğrenme isteğin ve vizyonundur.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#s3">
+              Hangi alanlarda projeler yapıyorsunuz?
+            </button>
+          </h3>
+          <div id="s3" class="accordion-collapse collapse" data-bs-parent="#sssListe">
+            <div class="accordion-body">
+              Proje alanlarını buraya yaz (yazılım, donanım, yapay zeka, oyun, web...).
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#s4">
+              Etkinlikler ücretli mi?
+            </button>
+          </h3>
+          <div id="s4" class="accordion-collapse collapse" data-bs-parent="#sssListe">
+            <div class="accordion-body">
+              Topluluğumuz tarafından düzenlenen temel eğitimler ve workshoplar üyelerimize tamamen ücretsizdir.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section id="iletisim" class="bolum">
+    <div class="container">
+      <p class="mono-tag">// 05 iletişim</p>
+      <h2 class="bolum-baslik">Bize ulaş.</h2>
+
+      <div class="row g-3 mt-3">
+        <div class="col-md-6 col-lg-4">
+          <a href="mailto:fitechmudu@gmail.com" class="link-kutu">
+            <span class="link-ad">e-posta</span>
+            <span class="link-deger">fitechmudu@gmail.com →</span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <a href="#" class="link-kutu" target="_blank" rel="noopener">
+            <span class="link-ad">instagram</span>
+            <span class="link-deger">@kullanici_adi →</span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <a href="#" class="link-kutu" target="_blank" rel="noopener">
+            <span class="link-ad">linkedin</span>
+            <span class="link-deger">Fİ-TECH Mudanya Üniversitesi →</span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <a href="#" class="link-kutu" target="_blank" rel="noopener">
+            <span class="link-ad">whatsapp</span>
+            <span class="link-deger">Topluluk grubuna katıl →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>© 2026 Fİ-TECH · Mudanya Üniversitesi Fikir ve Teknoloji Kulübü</span>
+      <span>HTML, Bootstrap ve bolca kahveyle yazıldı.</span>
+    </div>
+  </footer>
+
+  <!-- KOMUT PALETİ -->
+  <div id="palet" class="palet" hidden>
+    <div class="palet-kutu">
+      <input id="palet-input" type="text" placeholder="bir komut yaz... (ekip, etkinlik, iletişim)" autocomplete="off">
+      <ul id="palet-liste"></ul>
+      <div class="palet-alt">↑↓ gez · Enter seç · Esc kapat</div>
+    </div>
+  </div>
+
+    <!-- GİZLİ OYUN -->
+  <div id="oyun" class="oyun" hidden>
+    <div class="oyun-kutu">
+      <div class="oyun-ust">
+        <span>bug_avi.exe</span>
+        <span>skor: <b id="oyun-skor">0</b></span>
+        <span>süre: <b id="oyun-sure">20</b></span>
+        <button id="oyun-kapat" type="button">✕</button>
+      </div>
+      <div id="oyun-alan" class="oyun-alan"></div>
+      <div id="oyun-mesaj" class="oyun-mesaj"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
