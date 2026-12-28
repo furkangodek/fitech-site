@@ -109,59 +109,188 @@
     </div>
   </section>
 
-    <!-- ETKİNLİKLER -->
+   <!-- ETKİNLİKLER -->
   <section id="etkinlikler" class="bolum">
     <div class="container">
       <p class="mono-tag">// 03 etkinlikler</p>
-      <h2 class="bolum-baslik">Git geçmişimiz.</h2>
-      <p class="bolum-metin">Her etkinlik, kulübün tarihine atılmış bir commit.</p>
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-3">
+        <h2 class="bolum-baslik m-0">Git geçmişimiz.</h2>
+        <div class="tl-oklar">
+          <button type="button" id="tl-sol" aria-label="Sola kaydır">&larr;</button>
+          <button type="button" id="tl-sag" aria-label="Sağa kaydır">&rarr;</button>
+        </div>
+      </div>
+      <p class="bolum-metin">Her etkinlik, kulübün tarihine atılmış bir commit. Bir kutuya tıkla, detayları ve fotoğrafları gör. Sağa ilerledikçe bugüne yaklaşırsın.</p>
 
-      <div class="git-log mt-5">
+      <!-- ZAMAN ÇİZGİSİ -->
+      <div class="tl" id="tl">
 
-        <article class="commit">
-          <span class="commit-nokta"></span>
-          <button class="commit-baslik" type="button" data-bs-toggle="collapse" data-bs-target="#c1">
-            <span class="commit-hash">a3f9c2e</span>
-            <span class="commit-mesaj">feat: örnek etkinlik 1</span>
-            <span class="commit-tarih">12 Kas 2026</span>
+        <div class="tl-oge">
+          <span class="tl-nokta"></span>
+          <button class="tl-kart" type="button" data-hedef="d-init">
+            <span class="tl-tarih">2024</span>
+            <span class="tl-foto logo"><img src="img/logo.png" alt="" loading="lazy"></span>
+            <span class="tl-baslik">init: kulüp kuruldu</span>
           </button>
-          <div class="collapse" id="c1">
-            <div class="commit-detay">
-              Etkinliğin kısa açıklaması buraya gelecek. Nerede yapıldı, kimler katıldı, ne öğrenildi?
-            </div>
-          </div>
-        </article>
+        </div>
 
-        <article class="commit">
-          <span class="commit-nokta"></span>
-          <button class="commit-baslik" type="button" data-bs-toggle="collapse" data-bs-target="#c2">
-            <span class="commit-hash">7be41d0</span>
-            <span class="commit-mesaj">feat: örnek etkinlik 2</span>
-            <span class="commit-tarih">28 Eki 2026</span>
+        <div class="tl-oge">
+          <span class="tl-nokta"></span>
+          <button class="tl-kart" type="button" data-hedef="d-zirve25">
+            <span class="tl-tarih">21 Mayıs 2025</span>
+            <span class="tl-foto"><img src="img/etkinlik/zirve25-1.jpg" alt="" loading="lazy"></span>
+            <span class="tl-baslik">Bilişim Zirvesi 2025</span>
           </button>
-          <div class="collapse" id="c2">
-            <div class="commit-detay">
-              İkinci etkinliğin açıklaması.
-            </div>
-          </div>
-        </article>
+        </div>
 
-        <article class="commit">
-          <span class="commit-nokta"></span>
-          <button class="commit-baslik" type="button" data-bs-toggle="collapse" data-bs-target="#c3">
-            <span class="commit-hash">0c5d8a1</span>
-            <span class="commit-mesaj">init: kulüp kuruldu</span>
-            <span class="commit-tarih">2024</span>
+        <div class="tl-oge">
+          <span class="tl-nokta"></span>
+          <button class="tl-kart" type="button" data-hedef="d-devfest">
+            <span class="tl-tarih">20 Aralık 2025</span>
+            <span class="tl-foto"><img src="img/etkinlik/devfest-2.jpg" alt="" loading="lazy"></span>
+            <span class="tl-baslik">DevFest Bursa</span>
           </button>
-          <div class="collapse" id="c3">
-            <div class="commit-detay">
-              Fİ-TECH'in ilk adımı. Her şey burada başladı.
-            </div>
+        </div>
+
+        <div class="tl-oge">
+          <span class="tl-nokta"></span>
+          <button class="tl-kart" type="button" data-hedef="d-sql">
+            <span class="tl-tarih">9 Ocak 2026</span>
+            <span class="tl-foto"><img src="img/etkinlik/sql-1.jpg" alt="" loading="lazy"></span>
+            <span class="tl-baslik">SQL Workshop</span>
+          </button>
+        </div>
+
+        <div class="tl-oge">
+          <span class="tl-nokta"></span>
+          <button class="tl-kart" type="button" data-hedef="d-yazaki">
+            <span class="tl-tarih">14 Mart 2026</span>
+            <span class="tl-foto"><img src="img/etkinlik/yazaki-1.jpg" alt="" loading="lazy"></span>
+            <span class="tl-baslik">Yazaki teknik gezisi</span>
+          </button>
+        </div>
+
+        <div class="tl-oge">
+          <span class="tl-nokta"></span>
+          <button class="tl-kart" type="button" data-hedef="d-zirve26">
+            <span class="tl-tarih">16 Nisan 2026</span>
+            <span class="tl-foto"><img src="img/etkinlik/zirve26-1.jpg" alt="" loading="lazy"></span>
+            <span class="tl-baslik">Bilişim Zirvesi 2026</span>
+          </button>
+        </div>
+
+        <div class="tl-oge">
+          <span class="tl-nokta"></span>
+          <button class="tl-kart plan" type="button" data-hedef="d-bilisimvar">
+            <span class="tl-tarih">27 Nisan 2027</span>
+            <span class="tl-foto sayi"><b id="kalan-gun">--</b> gün kaldı</span>
+            <span class="tl-baslik">Bilişimvar Zirvesi</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- DETAYLAR -->
+      <div class="tl-detay-alan">
+
+        <div class="tl-detay" id="d-init" hidden>
+          <div class="tl-detay-ust">0c5d8a1 · 2024</div>
+          <h3>init: kulüp kuruldu</h3>
+          <p>Fİ-TECH&rsquo;in ilk adımı. Her şey burada başladı.</p>
+        </div>
+
+        <div class="tl-detay" id="d-zirve25" hidden>
+          <div class="tl-detay-ust">2a6c9e8 · 21 Mayıs 2025, 10.00</div>
+          <h3>Bilişim Zirvesi 2025</h3>
+          <div class="commit-meta">
+            <span><b>tür</b> konferans · seminer · stant</span>
+            <span><b>yer</b> Mudanya Üniversitesi Konferans Salonu</span>
+            <span><b>katılımcı</b> 200+</span>
           </div>
-        </article>
+          <p>Yazılım ve yapay zekâ başta olmak üzere bilişim sektöründen yöneticilerin katıldığı zirvede konferans ve seminerler düzenlendi. 15&rsquo;e yakın sektörden isimler konuk oldu ve bilgi ve deneyimlerini katılımcılarla paylaştı. Açılan stantlar öğrencilere sektör temsilcileriyle iletişim kurma ve çalışmalarını tanıma fırsatı sundu.</p>
+          <div class="foto-izgara">
+            <button class="foto-ac" type="button" data-src="img/etkinlik/zirve25-1.jpg"><img src="img/etkinlik/zirve25-1.jpg" alt="Bilişim Zirvesi 2025&rsquo;te sahnede toplu fotoğraf" loading="lazy"></button>
+            <button class="foto-ac" type="button" data-src="img/etkinlik/zirve25-2.jpg"><img src="img/etkinlik/zirve25-2.jpg" alt="Bilişim Zirvesi 2025 konferans salonu" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div class="tl-detay" id="d-devfest" hidden>
+          <div class="tl-detay-ust">d71f0c3 · 20 Aralık 2025</div>
+          <h3>DevFest Bursa</h3>
+          <div class="commit-meta">
+            <span><b>tür</b> konferans · atölye · stant</span>
+            <span><b>yer</b> Bursa Merinos Kültür Merkezi</span>
+            <span><b>katılımcı</b> 300+</span>
+          </div>
+          <p>Bursa Google Developers topluluğunun organize ettiği DevFest&rsquo;te farklı sektörlerden katılımcılar konferans ve atölyelerde bir araya geldi. Fikir ve Teknoloji Kulübü olarak etkinlikte stant açtık ve birçok geliştirici, öğrenci ve sektör temsilcisiyle tanışma fırsatı bulduk.</p>
+          <div class="foto-izgara">
+            <button class="foto-ac" type="button" data-src="img/etkinlik/devfest-1.jpg"><img src="img/etkinlik/devfest-1.jpg" alt="DevFest&rsquo;te sahnede bir konuşmacı" loading="lazy"></button>
+            <button class="foto-ac" type="button" data-src="img/etkinlik/devfest-2.jpg"><img src="img/etkinlik/devfest-2.jpg" alt="DevFest Bursa&rsquo;da toplu fotoğraf" loading="lazy"></button>
+            <button class="foto-ac" type="button" data-src="img/etkinlik/devfest-3.jpg"><img src="img/etkinlik/devfest-3.jpg" alt="DevFest Bursa&rsquo;da toplu fotoğraf" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div class="tl-detay" id="d-sql" hidden>
+          <div class="tl-detay-ust">4b8e1a6 · 9 Ocak 2026</div>
+          <h3>SQL Workshop</h3>
+          <div class="commit-meta">
+            <span><b>tür</b> workshop</span>
+            <span><b>yer</b> Mudanya Üniversitesi Konferans Salonu</span>
+            <span><b>katılımcı</b> 50</span>
+          </div>
+          <p>My Tohum&rsquo;dan gelen IT yöneticileri SQL&rsquo;in temellerini, kullanım alanlarını ve yeniliklerini hem teorik hem uygulamalı olarak anlattı. Katılımcılar önce gerekli yazılımı indirip kurdu, ardından temel sorgu yazımına geçti. SQL ile neler yapılabileceğini yöneticilerin rehberliğinde bizzat deneyerek öğrendi.</p>
+          <div class="foto-izgara">
+            <button class="foto-ac" type="button" data-src="img/etkinlik/sql-1.jpg"><img src="img/etkinlik/sql-1.jpg" alt="SQL Workshop sunumu" loading="lazy"></button>
+            <button class="foto-ac" type="button" data-src="img/etkinlik/sql-2.jpg"><img src="img/etkinlik/sql-2.jpg" alt="SQL Workshop&rsquo;ta konuşmacıyla fotoğraf" loading="lazy"></button>
+            <button class="foto-ac" type="button" data-src="img/etkinlik/sql-3.jpg"><img src="img/etkinlik/sql-3.jpg" alt="SQL Workshop sunum anı" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div class="tl-detay" id="d-yazaki" hidden>
+          <div class="tl-detay-ust">9c3d4f2 · 14 Mart 2026</div>
+          <h3>Yazaki Fabrikası teknik gezisi</h3>
+          <div class="commit-meta">
+            <span><b>tür</b> teknik gezi</span>
+            <span><b>yer</b> Mudanya Yazaki Fabrikası</span>
+            <span><b>katılımcı</b> 20</span>
+          </div>
+          <p>Mühendislik Kulübü ile birlikte düzenlenen teknik gezide Yazaki Fabrikası&rsquo;nın işleyişi hakkında bilgi edinildi. Katılımcılar fabrikanın çalışma ortamını yerinde tanıma ve işleyişini yakından gözlemleme fırsatı buldu.</p>
+          <div class="foto-izgara">
+            <button class="foto-ac" type="button" data-src="img/etkinlik/yazaki-1.jpg"><img src="img/etkinlik/yazaki-1.jpg" alt="Yazaki Fabrikası&rsquo;nda toplu fotoğraf" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div class="tl-detay" id="d-zirve26" hidden>
+          <div class="tl-detay-ust">e5a1b07 · 16 Nisan 2026</div>
+          <h3>Bilişim Zirvesi 2026</h3>
+          <div class="commit-meta">
+            <span><b>tür</b> konferans · stant</span>
+            <span><b>yer</b> Mudanya Üniversitesi Konferans Salonu</span>
+            <span><b>katılımcı</b> 200+</span>
+          </div>
+          <p>Bilişim sektöründen IT yöneticilerinin katıldığı zirvede bu yıl yapay zekâ ve siber güvenlik konuları ele alındı. Konuşmacılar alanlarındaki bilgi ve deneyimlerini katılımcılarla paylaştı. Etkinlik kapsamında açılan stantlar da öğrencilere sektör temsilcileriyle iletişim kurma ve çalışmalarını tanıma fırsatı sundu.</p>
+          <div class="foto-izgara">
+            <button class="foto-ac" type="button" data-src="img/etkinlik/zirve26-1.jpg"><img src="img/etkinlik/zirve26-1.jpg" alt="Bilişim Zirvesi 2026 konferans salonu" loading="lazy"></button>
+            <button class="foto-ac" type="button" data-src="img/etkinlik/zirve26-2.jpg"><img src="img/etkinlik/zirve26-2.jpg" alt="Bilişim Zirvesi 2026 afişi" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div class="tl-detay plan" id="d-bilisimvar" hidden>
+          <div class="tl-detay-ust">* feature/bilisimvar-zirvesi · planlandı</div>
+          <h3>Bilişimvar Zirvesi</h3>
+          <p>27 Nisan 2027 · detaylar yakında.</p>
+          <div class="geri-sayim" id="geri-sayim">
+            <div class="sayac"><b id="sayac-gun">--</b><span>gün</span></div>
+            <div class="sayac"><b id="sayac-saat">--</b><span>saat</span></div>
+            <div class="sayac"><b id="sayac-dk">--</b><span>dakika</span></div>
+          </div>
+        </div>
 
       </div>
     </div>
+
+    <!-- FOTOĞRAF BÜYÜTME -->
+    <div id="lightbox" hidden><img src="" alt=""></div>
   </section>
 
    <!-- EKİP -->
