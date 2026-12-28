@@ -248,3 +248,31 @@ function oyunuKapat() {
 document.getElementById('oyun-kapat').addEventListener('click', oyunuKapat);
 oyun.addEventListener('click', (e) => { if (e.target === oyun) oyunuKapat(); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') oyunuKapat(); });
+
+// ===== Etkinlikler: yatay zaman çizgisi =====
+const tl = document.getElementById('tl');
+const kartlar = tl.querySelectorAll('.tl-kart');
+const detaylar = document.querySelectorAll('.tl-detay');
+
+function etkinlikSec(kart) {
+  kartlar.forEach((k) => {
+    k.classList.toggle('on', k === kart);
+    k.setAttribute('aria-pressed', k === kart);
+  });
+  detaylar.forEach((d) => { d.hidden = d.id !== kart.dataset.hedef; });
+}
+
+kartlar.forEach((k) => k.addEventListener('click', () => etkinlikSec(k)));
+
+document.getElementById('tl-sol').addEventListener('click', () => {
+  tl.scrollBy({ left: -420, behavior: 'smooth' });
+});
+document.getElementById('tl-sag').addEventListener('click', () => {
+  tl.scrollBy({ left: 420, behavior: 'smooth' });
+});
+
+document.getElementById('kalan-gun').textContent =
+  Math.max(0, Math.ceil((hedefTarih - new Date()) / 86400000));
+
+etkinlikSec(kartlar[kartlar.length - 1]);   // açılışta yaklaşan etkinlik seçili
+tl.scrollLeft = tl.scrollWidth;              // çizgi en sağa kaysın
